@@ -1,0 +1,53 @@
+.app {
+  text-align: center;
+  padding: 30px;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f8fafc;
+  min-height: 100vh;
+}
+
+h1 {
+  color: #333;
+}
+
+.search-bar {
+  padding: 10px;
+  width: 300px;
+  margin: 20px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.user-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.user-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.user-card:hover {
+  transform: scale(1.05);
+}
+
+.user-card img {
+  border-radius: 50%;
+  width: 80px;
+  height: 80px;
+}
+
+.user-card h3 {
+  margin: 10px 0 5px 0;
+}
+
+.user-card p {
+  margin: 3px 0;
+  color: #555;
+}
